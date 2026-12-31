@@ -62,7 +62,7 @@ export const shopContent = {
     "EIGENE SOFTWARE",
   ],
   footer: {
-    note: "© 2026 Bootlabs · Software & Hardware",
+    copyright: { fallbackYear: 2026, text: "Bootlabs · Software & Hardware" },
     links: [
       { label: "bootlabs.de", href: "https://bootlabs.de" },
       { label: "Impressum", href: "/impressum" },
