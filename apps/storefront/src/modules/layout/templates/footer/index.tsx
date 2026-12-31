@@ -1,5 +1,6 @@
 import { shopContent } from "@lib/content"
 import LocalizedClientLink from "@modules/common/components/localized-client-link"
+import CopyrightYear from "@modules/layout/components/copyright-year"
 import BootLogo from "@modules/layout/components/boot-logo"
 
 export default async function Footer() {
@@ -20,7 +21,10 @@ export default async function Footer() {
             )
           )}
         </nav>
-        <p>{shopContent.footer.note}</p>
+        <p>
+          © <CopyrightYear fallbackYear={shopContent.footer.copyright.fallbackYear} />{" "}
+          {shopContent.footer.copyright.text}
+        </p>
       </div>
     </footer>
   )
